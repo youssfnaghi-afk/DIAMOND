@@ -1,0 +1,302 @@
+<!-- =========================================
+     SECTION 2 البدايه 
+     OUR HANDMADE PRODUCTS
+========================================= -->
+<section class="sec2">
+
+
+<div class="products-section">
+
+    <!-- SECTION TITLE -->
+    <div class="products-heading">
+
+        <span class="products-subtitle">
+            صُنعت بحب وإتقان
+        </span>
+
+        <h2 class="products-title" data-title="إبداعاتنا"></h2>
+
+        <div class="heading-line"></div>
+
+        <p class="products-description">
+            قطع فريدة تحمل بين تفاصيلها حكاية من الجمال والإبداع
+        </p>
+
+    </div>
+
+
+    <!-- PRODUCTS FILTER -->
+    <div class="products-filters">
+
+        <span class="filter-item active">الكل</span>
+        <span class="filter-item">شنط الخرز</span>
+        <span class="filter-item">زفاف ومناسبات</span>
+        <span class="filter-item">إكسسوارات</span>
+
+    </div>
+
+
+    <!-- PRODUCTS GRID -->
+    <div class="products-grid">
+
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/4.jpg"
+                     alt="علب خواتم الزفاف">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    زفاف ومناسبات
+                </span>
+
+                <h3>علب خواتم الزفاف</h3>
+
+                <p>
+                    علب أنيقة مزينة باللؤلؤ والتفاصيل الراقية،
+                    لتحتفظ بأجمل لحظات العمر.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/3.jpg"
+                     alt="حقيبة اللؤلؤ المطرزة">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    شنط خرز
+                </span>
+
+                <h3>حقيبة اللؤلؤ المطرزة</h3>
+
+                <p>
+                    حقيبة مصنوعة يدوياً بتطريز ناعم
+                    وحبات اللؤلؤ ولمسات من الفخامة.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/2.jpg"
+                     alt="مرآة الذكريات">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    زفاف ومناسبات
+                </span>
+
+                <h3>مرآة الذكريات</h3>
+
+                <p>
+                    قطعة فنية مزينة بالكريستال واللؤلؤ،
+                    لتوثيق أجمل المناسبات.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 4 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/1.jpg"
+                     alt="حقيبة اللؤلؤ السوداء">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    شنط خرز
+                </span>
+
+                <h3>حقيبة اللؤلؤ السوداء</h3>
+
+                <p>
+                    تصميم يدوي مميز من الخرز الأسود اللامع،
+                    مع لمسة من الساتان الأنيق.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 5 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/9.jpg"
+                     alt="باقة الورد الملكية">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    زفاف ومناسبات
+                </span>
+
+                <h3>باقة الورد الملكية</h3>
+
+                <p>
+                    باقة عروس مصنوعة يدوياً من الورود البيضاء،
+                    بتفاصيل لؤلؤية ساحرة.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 6 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/6.jpg"
+                     alt="حقيبة اللؤلؤ الملكية">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    شنط خرز
+                </span>
+
+                <h3>حقيبة اللؤلؤ الملكية</h3>
+
+                <p>
+                    حقيبة سهرة مرصعة بحبات اللؤلؤ،
+                    بتصميم ناعم يجمع بين الرقة والأناقة.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 7 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/8.jpg"
+                     alt="دعوة الزفاف الفاخرة">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    زفاف ومناسبات
+                </span>
+
+                <h3>دعوة الزفاف الفاخرة</h3>
+
+                <p>
+                    دعوة بتصميم يدوي أنيق،
+                    تجمع بين التطريز الذهبي والتفاصيل الرقيقة.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 8 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/5.jpg"
+                     alt="تاج اللؤلؤ والكريستال">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    إكسسوارات
+                </span>
+
+                <h3>تاج اللؤلؤ والكريستال</h3>
+
+                <p>
+                    إكسسوار شعر مصنوع يدوياً من اللؤلؤ
+                    والكريستال لإطلالة مليئة بالرقة.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 9 -->
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="sec2/7.jpg"
+                     alt="لوحة المناسبات الكريستالية">
+
+                <div class="image-overlay"></div>
+            </div>
+
+            <div class="product-info">
+
+                <span class="product-category">
+                    زفاف ومناسبات
+                </span>
+
+                <h3>لوحة المناسبات الكريستالية</h3>
+
+                <p>
+                    لوحة تذكارية مزينة بالكريستال واللؤلؤ،
+                    لتخليد أجمل اللحظات السعيدة.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+</section>
+
+<!-- =========================================
+     SECTION 2 النهايه 
+========================================= -->

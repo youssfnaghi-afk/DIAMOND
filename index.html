@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DIAMOND</title>
+
+   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="DIAMOND.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<script>
+(function () {
+    try {
+        if (sessionStorage.getItem("gxSession") === "1") {
+            document.documentElement.classList.add("gx-skip");
+        }
+    } catch (e) {}
+})();
+</script>
+
+
+
+
+
+   
+</head>
+<body>
+
+
+
+<div class="gx-intro" id="gxIntro" dir="rtl" role="dialog" aria-label="شاشة الدخول">
+
+    <!-- الستارة -->
+    <div class="gx-panel gx-panel-r"></div>
+    <div class="gx-panel gx-panel-l"></div>
+
+    <!-- المسرح -->
+    <div class="gx-stage" id="gxStage">
+
+        <div class="gx-glow gx-glow-a"></div>
+        <div class="gx-glow gx-glow-b"></div>
+        <div class="gx-rays"></div>
+        <div class="gx-sparkles" id="gxSparkles"></div>
+
+        <div class="gx-ring gx-ring-1"></div>
+        <div class="gx-ring gx-ring-2"></div>
+        <div class="gx-ring gx-ring-3"></div>
+
+        <!-- البراند -->
+        <div class="gx-brand" id="gxBrand">
+            <svg class="gx-gem" viewBox="0 0 100 90" aria-hidden="true">
+                <path pathLength="1" d="M25 8 H75 L96 34 L50 84 L4 34 Z"/>
+                <path pathLength="1" d="M4 34 H96"/>
+                <path pathLength="1" d="M25 8 L36 34 L50 84 L64 34 L75 8"/>
+                <path pathLength="1" d="M36 34 L50 8 L64 34"/>
+            </svg>
+
+            <div class="gx-eyebrow" dir="ltr">THE BEAUTY OF HANDMADE</div>
+
+            <div class="gx-logo" dir="ltr" aria-label="DIAMOND">
+                <span style="--i:0">D</span><span style="--i:1">I</span><span style="--i:2">A</span><span style="--i:3">M</span><span style="--i:4">O</span><span style="--i:5">N</span><span style="--i:6">D</span>
+            </div>
+
+            <div class="gx-line"></div>
+            <p class="gx-tagline">تفاصيل صغيرة ... تصنع جمالاً لا يُنسى</p>
+        </div>
+
+        <!-- إدخال الاسم -->
+        <div class="gx-welcome" id="gxWelcome">
+            <div class="gx-eyebrow gx-eyebrow-sm" dir="ltr">A SPECIAL PLACE FOR YOU</div>
+            <p class="gx-welcome-title">شرفتنا في <bdi>DIAMOND</bdi></p>
+            <p class="gx-welcome-sub">يسعدنا معرفة اسمك</p>
+
+            <input type="text" id="gxName" placeholder="اكتب اسمك هنا..."
+                   maxlength="30" autocomplete="given-name" aria-label="اسمك">
+
+            <button type="button" id="gxBtn">
+                <span>دخول الموقع</span>
+                <span class="gx-arrow" aria-hidden="true">←</span>
+            </button>
+
+            <div class="gx-error" id="gxError" role="alert" aria-live="polite">
+                من فضلك اكتب اسمك أولاً
+            </div>
+        </div>
+
+        <!-- الترحيب -->
+        <div class="gx-greet" id="gxGreet">
+            <div class="gx-greet-line"></div>
+            <p class="gx-greet-top">أهلاً بيك في عالم <bdi>DIAMOND</bdi></p>
+            <p class="gx-greet-name" id="gxGreetName"></p>
+            <p class="gx-greet-bottom">سعداء بوجودك معنا</p>
+        </div>
+
+        <div class="gx-flash" id="gxFlash"></div>
+    </div>
+</div>
+
+<!-- =========================================
+     نهاية شاشة الدخول يا يوسف - DIAMOND INTRO
+========================================= -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- =====================================
+     بداية الهيدر يا يوسف
+===================================== -->
+<div class="KL-HEAD">
+
+<!-- ===== HEADER START ===== -->
+ <header>
+    <div class="navbar">
+        <div class="logo">DIAMOND</div>
+
+         <nav class="main-nav" aria-label="القائمة الرئيسية">
+            <a href="#home" class="active" aria-current="page">الرئيسية</a>
+            <a href="#about">من نحن</a>
+            <a href="#products">منتجاتنا</a>
+            <a href="#latest-products">أحدث المنتجات</a>
+            <a href="#custom-design">طلب التصميم</a>
+            <a href="#footer">تواصل معنا</a>
+        </nav>
+    </div>
+
+ </header>
+
+<!-- =====================================
+     نهاية الهيدر يا يوسف
+===================================== -->
+
+
+<!-- =========================================
+     بداية الصفحة الرئيسية يا يوسف
+     DIAMOND - HOME PAGE
+========================================= -->
+
+<div class="cont-head" id="home" >
+
+    <div class="diamond-logo">
+        DIAMOND
+    </div>
+
+    <p class="diamond-subtitle">
+        HANDMADE WITH LOVE
+    </p>
+
+    <div class="head-divider"></div>
+
+    <div class="head-content">
+
+        <h1>
+            كل قطعة لها حكاية...
+        </h1>
+
+        <h2>
+            وكل تفصيلة تصنع اختلافاً
+        </h2>
+
+        <p>
+            نصنع لكِ قطعاً يدوية استثنائية، تجمع بين الأناقة
+            والإبداع، وتُحاك بكل حب واهتمام بالتفاصيل.
+        </p>
+
+        <a href="#products" class="head-btn"> 
+            اكتشفي مجموعتنا
+            <span>←</span>
+        </a>
+
+        <div class="made-with-love">
+            صُنعت بحب <span>♡</span>
+        </div>
+
+    </div>
+
+    <div class="head-decoration"></div>
+
+</div>
+
+<!-- =========================================
+     نهاية الصفحة الرئيسية يا يوسف
+========================================= -->
+</div>
+
+
+
+
+
+
+
+
+
+<!-- =========================================
+     بداية سكشن 1 - قسم من نحن
+========================================= -->
+<section class="sec1" id="about">
+
+<div class="about-container">
+
+    <!-- الصورة على الشمال -->
+    <div class="about-image-box">
+
+        <img src="img about us.png" alt="حقائب DIAMOND المصنوعة يدوياً">
+
+        <div class="about-image-overlay">
+            <span>DIAMOND</span>
+            <small>HANDMADE WITH LOVE</small>
+        </div>
+
+        <div class="about-image-frame"></div>
+
+    </div>
+
+
+    <!-- المحتوى على اليمين -->
+    <div class="about-content">
+
+        <div class="about-small-title">
+            <span></span>
+            <p>من نحن</p>
+            <span class="diamond-symbol">◇</span>
+            <span></span>
+        </div>
+
+
+        <div class="about-heading">
+
+            <h1>
+                في <span>DIAMOND</span>..
+                <br>
+                نصنع الجمال بكل تفاصيله
+            </h1>
+
+        </div>
+
+
+        <div class="about-description">
+
+            <p>
+                نحن DIAMOND، علامة متخصصة في عالم الهاند ميد،
+                نؤمن أن الإبداع يبدأ من فكرة صغيرة، ويكتمل
+                باهتمامنا بأدق التفاصيل.
+            </p>
+
+            <p>
+                نقدم لك مجموعة مميزة من الحقائب والإكسسوارات
+                المصنوعة يدوياً، بالإضافة إلى الخامات والمستلزمات
+                التي تساعدك على إطلاق إبداعك الخاص.
+            </p>
+
+        </div>
+
+
+        <!-- مميزات DIAMOND -->
+        <div class="about-features">
+
+            <div class="about-feature">
+                <span class="feature-icon">✦</span>
+                <h3>تصاميم فريدة</h3>
+                <p>بلمسة عصرية</p>
+            </div>
+
+            <div class="about-feature">
+                <span class="feature-icon">♧</span>
+                <h3>دعم للإبداع</h3>
+                <p>والصناعات اليدوية</p>
+            </div>
+
+            <div class="about-feature">
+                <span class="feature-icon">◇</span>
+                <h3>جودة مميزة</h3>
+                <p>تستحق الثقة</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     نهاية سكشن 1 - قسم من نحن
+========================================= -->
+
+
+
+
+<!-- =========================================
+     SECTION 2 البدايه 
+     OUR HANDMADE PRODUCTS
+========================================= -->
+
+<section class="sec2" id="products">
+
+    <div class="products-section">
+
+        <!-- SECTION HEADING -->
+        <div class="products-heading">
+
+            <span class="products-subtitle">
+                صُنعت بحب وإتقان
+            </span>
+
+            <h2 class="products-title" data-title="إبداعاتنا">
+            </h2>
+
+            <div class="heading-line"></div>
+
+            <p class="products-description">
+                قطع فريدة تحمل بين تفاصيلها حكاية من الجمال والإبداع
+            </p>
+
+        </div>
+
+
+        <!-- PRODUCTS FILTERS -->
+        <div class="products-filters">
+
+            <button class="filter-item active" data-filter="all">
+                الكل
+            </button>
+
+            <button class="filter-item" data-filter="شنط خرز">
+                شنط الخرز
+            </button>
+
+            <button class="filter-item" data-filter="زفاف ومناسبات">
+                زفاف ومناسبات
+            </button>
+
+            <button class="filter-item" data-filter="إكسسوارات">
+                إكسسوارات
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCTS GRID -->
+        <div class="products-grid">
+
+
+            <!-- PRODUCT 1 -->
+            <article class="product-card" data-category="زفاف ومناسبات">
+
+                <div class="product-image">
+
+                    <img src="sec2/4.jpg" alt="علب خواتم الزفاف">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        زفاف ومناسبات
+                    </span>
+
+                    <h3>علب خواتم الزفاف</h3>
+
+                    <p>
+                        علب أنيقة مزينة باللؤلؤ والتفاصيل الراقية،
+                        لتحتفظ بأجمل لحظات العمر.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 2 -->
+            <article class="product-card" data-category="شنط خرز">
+
+                <div class="product-image">
+
+                    <img src="sec2/3.jpg" alt="حقيبة اللؤلؤ المطرزة">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        شنط خرز
+                    </span>
+
+                    <h3>حقيبة اللؤلؤ المطرزة</h3>
+
+                    <p>
+                        حقيبة مصنوعة يدوياً بتطريز ناعم
+                        وحبات اللؤلؤ ولمسات من الفخامة.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 3 -->
+            <article class="product-card" data-category="زفاف ومناسبات">
+
+                <div class="product-image">
+
+                    <img src="sec2/2.jpg" alt="مرآة الذكريات">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        زفاف ومناسبات
+                    </span>
+
+                    <h3>مرآة الذكريات</h3>
+
+                    <p>
+                        قطعة فنية مزينة بالكريستال واللؤلؤ،
+                        لتوثيق أجمل المناسبات.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 4 -->
+            <article class="product-card" data-category="شنط خرز">
+
+                <div class="product-image">
+
+                    <img src="sec2/1.jpg" alt="حقيبة اللؤلؤ السوداء">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        شنط خرز
+                    </span>
+
+                    <h3>حقيبة اللؤلؤ السوداء</h3>
+
+                    <p>
+                        تصميم يدوي مميز من الخرز الأسود اللامع،
+                        مع لمسة من الساتان الأنيق.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 5 -->
+            <article class="product-card" data-category="زفاف ومناسبات">
+
+                <div class="product-image">
+
+                    <img src="sec2/9.jpg" alt="باقة الورد الملكية">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        زفاف ومناسبات
+                    </span>
+
+                    <h3>باقة الورد الملكية</h3>
+
+                    <p>
+                        باقة عروس مصنوعة يدوياً من الورود البيضاء،
+                        بتفاصيل لؤلؤية ساحرة.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 6 -->
+            <article class="product-card" data-category="شنط خرز">
+
+                <div class="product-image">
+
+                    <img src="sec2/6.jpg" alt="حقيبة اللؤلؤ الملكية">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        شنط خرز
+                    </span>
+
+                    <h3>حقيبة اللؤلؤ الملكية</h3>
+
+                    <p>
+                        حقيبة سهرة مرصعة بحبات اللؤلؤ،
+                        بتصميم ناعم يجمع بين الرقة والأناقة.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 7 -->
+            <article class="product-card" data-category="زفاف ومناسبات">
+
+                <div class="product-image">
+
+                    <img src="sec2/8.jpg" alt="دعوة الزفاف الفاخرة">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        زفاف ومناسبات
+                    </span>
+
+                    <h3>دعوة الزفاف الفاخرة</h3>
+
+                    <p>
+                        دعوة بتصميم يدوي أنيق،
+                        تجمع بين التطريز الذهبي والتفاصيل الرقيقة.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 8 -->
+            <article class="product-card" data-category="إكسسوارات">
+
+                <div class="product-image">
+
+                    <img src="sec2/5.jpg" alt="تاج اللؤلؤ والكريستال">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        إكسسوارات
+                    </span>
+
+                    <h3>تاج اللؤلؤ والكريستال</h3>
+
+                    <p>
+                        إكسسوار شعر مصنوع يدوياً من اللؤلؤ
+                        والكريستال لإطلالة مليئة بالرقة.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 9 -->
+            <article class="product-card" data-category="زفاف ومناسبات">
+
+                <div class="product-image">
+
+                    <img src="sec2/7.jpg" alt="لوحة المناسبات الكريستالية">
+
+                    <div class="image-overlay"></div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        زفاف ومناسبات
+                    </span>
+
+                    <h3>لوحة المناسبات الكريستالية</h3>
+
+                    <p>
+                        لوحة تذكارية مزينة بالكريستال واللؤلؤ،
+                        لتخليد أجمل اللحظات السعيدة.
+                    </p>
+
+                </div>
+
+            </article>
+      
+
+        </div>
+
+
+
+    </div>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div class="s2-lightbox" id="s2Lightbox">
+
+        <button class="s2-close" id="s2Close" aria-label="إغلاق">
+            &times;
+        </button>
+
+        <img src="" alt="" id="s2LightboxImg">
+
+        <div class="s2-lightbox-caption" id="s2Caption"></div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     SECTION 2 النهايه 
+========================================= -->
+
+
+
+
+
+
+<!-- =========================================
+     SECTION 3 البدايه
+========================================= -->
+
+<section class="sec3" id="latest-products">
+
+    <div class="latest-container">
+
+        <!-- LEFT SIDE -->
+        <div class="latest-main">
+
+            <div class="latest-heading">
+                <span class="latest-subtitle">EXCLUSIVE COLLECTION</span>
+
+                <h2>أحدث المنتجات</h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+                    اكتشف أحدث إبداعاتنا المختارة بعناية،
+                    حيث تلتقي الأناقة بالفخامة في كل تفصيلة.
+                </p>
+            </div>
+
+            <div class="main-product">
+                <img src="sec3/one-sec3.png" alt="Main Product">
+
+                <div class="main-product-overlay">
+                    <span>ROYAL COLLECTION</span>
+                    <h3>Elegance In Every Detail</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE : FOUR PRODUCTS -->
+        <div class="latest-products-grid">
+
+            <div class="latest-card">
+                <span class="new-badge">NEW</span>
+                <img src="sec3/1.jpg" alt="Product 1">
+                <div class="card-overlay">
+                    <span>ROYAL COLLECTION</span>
+                </div>
+            </div>
+
+            <div class="latest-card">
+                <span class="new-badge">NEW</span>
+                <img src="sec3/2.jpg" alt="Product 2">
+                <div class="card-overlay">
+                    <span>ROYAL COLLECTION</span>
+                </div>
+            </div>
+
+            <div class="latest-card">
+                <span class="new-badge">NEW</span>
+                <img src="sec3/3.jpg" alt="Product 3">
+                <div class="card-overlay">
+                    <span>ROYAL COLLECTION</span>
+                </div>
+            </div>
+
+            <div class="latest-card">
+                <span class="new-badge">NEW</span>
+                <img src="sec3/4.jpg" alt="Product 4">
+                <div class="card-overlay">
+                    <span>ROYAL COLLECTION</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    
+<!-- IMAGE LIGHTBOX -->
+
+<div class="image-lightbox" id="imageLightbox">
+
+    <button class="lightbox-close" id="lightboxClose">
+        &times;
+    </button>
+
+    <img src="" alt="Preview" id="lightboxImage">
+
+</div>
+
+</section>
+
+
+
+<section class="sec4"  id="custom-design">
+
+    <!-- SECTION 4 - PART 1 START -->
+    <div class="cont1-sec4" id="Home-design">
+
+        <div class="content-cont1-sec4">
+
+            <!-- Crown -->
+            <div class="crown-cont1-sec4">
+                👑
+            </div>
+
+            <!-- Small Heading -->
+            <h3 class="subtitle-cont1-sec4">
+                هاند ميد بروح من القلب
+            </h3>
+
+            <!-- Main Heading -->
+            <h1 class="title-cont1-sec4">
+                اصنع تصميمك الخاص
+            </h1>
+
+            <!-- Description -->
+            <p class="desc-cont1-sec4">
+                كل تفصيلة تحكي قصة .. دعينا نحول فكرتك إلى واقع جميل
+            </p>
+
+            <!-- Start Design Button -->
+            <a href="#p2Name" class="btn-cont1-sec4">
+                ابدأ طلب تصميمك الآن
+                <span>❯</span>
+            </a>
+
+        </div>
+
+    </div>
+    <!-- SECTION 4 - PART 1 END -->
+
+
+
+
+
+
+<!-- ==========================================
+     PART 2 START
+========================================== -->
+
+
+<!-- =========================================
+     PART 2 - HANDMADE ORDER
+========================================= -->
+
+<div class="part2" id="part2">
+
+    <div class="p2-light-orb p2-orb-one"></div>
+    <div class="p2-light-orb p2-orb-two"></div>
+
+    <!-- TITLE -->
+    <div class="p2-heading">
+
+        <div class="p2-heading-line"></div>
+
+        <div class="p2-heading-content">
+            <span>✦</span>
+            <h2>اختر نوع التصميم</h2>
+            <span>✦</span>
+        </div>
+
+        <p>كل تفصيلة نصنعها بحب لتكون قطعة مميزة تشبه ذوقك</p>
+
+    </div>
+
+
+    <!-- PRODUCT CARDS -->
+    <div class="p2-products">
+
+        <article class="p2-card"
+            data-product="هدايا وتصميمات خاصة"
+            data-description="هدايا هاند ميد وتصميمات خاصة تناسب جميع المناسبات، نصنعها بعناية لتكون ذكرى لا تُنسى.">
+
+            <div class="p2-card-image">
+                <img src="sec4/1.jpg" alt="هدايا وتصميمات خاصة">
+                <div class="p2-image-overlay"></div>
+                <span class="p2-image-number">01</span>
+            </div>
+
+            <div class="p2-card-content">
+                <span class="p2-card-symbol">✧</span>
+                <h3>هدايا وتصميمات خاصة</h3>
+                <p>أفكار مميزة لكل مناسبة</p>
+                <span class="p2-card-action">اكتشف التصميم <b>←</b></span>
+            </div>
+
+        </article>
+
+
+        <article class="p2-card"
+            data-product="بوكيهات الورد"
+            data-description="بوكيهات ورد بتنسيقات يدوية راقية وألوان مميزة، لتكون هديتك مليئة بالمشاعر والجمال.">
+
+            <div class="p2-card-image">
+                <img src="sec4/2.jpg" alt="بوكيهات الورد">
+                <div class="p2-image-overlay"></div>
+                <span class="p2-image-number">02</span>
+            </div>
+
+            <div class="p2-card-content">
+                <span class="p2-card-symbol">✿</span>
+                <h3>بوكيهات الورد</h3>
+                <p>بوكيه يعبر عن مشاعرك</p>
+                <span class="p2-card-action">اكتشف التصميم <b>←</b></span>
+            </div>
+
+        </article>
+
+
+        <article class="p2-card"
+            data-product="مرايات كتب الكتاب"
+            data-description="مرايات كتب كتاب بتفاصيل أنيقة ولمسات من الورد واللؤلؤ لتكتمل فرحتك بأجمل شكل.">
+
+            <div class="p2-card-image">
+                <img src="sec4/3.jpg" alt="مرايات كتب الكتاب">
+                <div class="p2-image-overlay"></div>
+                <span class="p2-image-number">03</span>
+            </div>
+
+            <div class="p2-card-content">
+                <span class="p2-card-symbol">❀</span>
+                <h3>مرايات كتب الكتاب</h3>
+                <p>لمسة جمالية ليومك المميز</p>
+                <span class="p2-card-action">اكتشف التصميم <b>←</b></span>
+            </div>
+
+        </article>
+
+
+        <article class="p2-card"
+            data-product="شنط الخرز"
+            data-description="شنط خرز هاند ميد مصنوعة بعناية، تجمع بين الأناقة والتفاصيل الدقيقة في كل قطعة.">
+
+            <div class="p2-card-image">
+                <img src="sec4/4.jpg" alt="شنط الخرز">
+                <div class="p2-image-overlay"></div>
+                <span class="p2-image-number">04</span>
+            </div>
+
+            <div class="p2-card-content">
+                <span class="p2-card-symbol">♕</span>
+                <h3>شنط الخرز</h3>
+                <p>أناقة في كل تفصيلة</p>
+                <span class="p2-card-action">اكتشف التصميم <b>←</b></span>
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- PRODUCT MODAL -->
+    <div class="p2-modal" id="p2Modal">
+
+        <div class="p2-modal-box">
+
+            <button type="button" class="p2-modal-close"
+                id="p2ModalClose">×</button>
+
+            <div class="p2-modal-photo">
+                <img src="" id="p2ModalImg" alt="صورة المنتج">
+                <span>HANDMADE WITH LOVE</span>
+            </div>
+
+            <div class="p2-modal-info">
+
+                <span class="p2-modal-subtitle">
+                    EXCLUSIVE COLLECTION
+                </span>
+
+                <div class="p2-modal-decoration">✧</div>
+
+                <h2 id="p2ModalName"></h2>
+
+                <p id="p2ModalDesc"></p>
+
+                <button type="button" id="p2Choose"
+                    class="p2-gold-button">
+
+                    اختيار هذا المنتج
+                    <span>✦</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ORDER SECTION -->
+    <div class="p2-order-wrapper" id="p2OrderWrapper">
+
+
+        <!-- BENEFITS -->
+        <div class="p2-benefits">
+
+            <div class="p2-benefits-decoration">✧</div>
+
+            <span class="p2-benefits-overline">
+                MADE WITH LOVE
+            </span>
+
+            <h2>
+                لأنك تستحقين
+                <span>الأفضل</span>
+            </h2>
+
+            <div class="p2-benefits-heart">♡</div>
+
+            <div class="p2-benefits-list">
+
+                <div class="p2-benefit">
+                    <span>♢</span>
+                    <p>تصميم حسب ذوقك</p>
+                </div>
+
+                <div class="p2-benefit">
+                    <span>✧</span>
+                    <p>جودة عالية في التنفيذ</p>
+                </div>
+
+                <div class="p2-benefit">
+                    <span>◷</span>
+                    <p>مواعيد دقيقة للتسليم</p>
+                </div>
+
+            </div>
+
+            <div class="p2-benefits-bottom">
+                EVERY DETAIL MATTERS
+            </div>
+
+        </div>
+
+
+        <!-- FORM -->
+        <div class="p2-form-card">
+
+            <div class="p2-form-top">
+
+                <span>❧</span>
+
+                <div>
+                    <small>YOUR SPECIAL ORDER</small>
+                    <h2>اصنع تصميمك الخاص</h2>
+                </div>
+
+                <span>❧</span>
+
+            </div>
+
+
+            <div class="p2-form-description">
+                أخبرينا بتفاصيل طلبك، ودعينا نحول فكرتك إلى قطعة مميزة.
+            </div>
+
+
+            <form id="p2Form">
+
+                <div class="p2-form-grid">
+
+
+                    <!-- CUSTOMER NAME -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Name">
+                            الاسم بالكامل <span>*</span>
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>♙</span>
+
+                            <input type="text" 
+                                id="p2Name"
+                                name="name"
+                                placeholder="اكتبي اسمك هنا"
+                                required
+                                maxlength="100">
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Phone">
+                            رقم الهاتف / واتساب <span>*</span>
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>☎</span>
+
+                            <input type="tel"
+                                id="p2Phone"
+                                name="phone"
+                                placeholder="01xxxxxxxxx"
+                                pattern="01[0-9]{9}"
+                                title="أدخلي رقم هاتف مصري صحيح"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT TYPE -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Type">
+                            نوع المنتج <span>*</span>
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>✧</span>
+
+                            <select id="p2Type"
+                                name="productType"
+                                required>
+
+                                <option value="" selected disabled>
+                                    اختاري نوع التصميم
+                                </option>
+
+                                <option value="هدايا وتصميمات خاصة">
+                                    هدايا وتصميمات خاصة
+                                </option>
+
+                                <option value="بوكيهات الورد">
+                                    بوكيهات الورد
+                                </option>
+
+                                <option value="مرايات كتب الكتاب">
+                                    مرايات كتب الكتاب
+                                </option>
+
+                                <option value="شنط الخرز">
+                                    شنط الخرز
+                                </option>
+
+                                <option value="تصميم خاص">
+                                    تصميم خاص
+                                </option>
+
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLOR -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Color">
+                            اللون المفضل
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>◉</span>
+
+                            <input type="text"
+                                id="p2Color"
+                                name="color"
+                                placeholder="مثلاً: ذهبي، وردي، أبيض">
+                        </div>
+
+                    </div>
+
+
+                    <!-- QUANTITY -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Quantity">
+                            الكمية المطلوبة <span>*</span>
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>▤</span>
+
+                            <input type="number"
+                                id="p2Quantity"
+                                name="quantity"
+                                min="1"
+                                max="999"
+                                value="1"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DATE -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Date">
+                            موعد الاستلام المطلوب <span>*</span>
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>▦</span>
+
+                            <input type="date"
+                                id="p2Date"
+                                name="date"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DELIVERY -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Delivery">
+                            طريقة الاستلام <span>*</span>
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>⌖</span>
+
+                            <select id="p2Delivery"
+                                name="delivery"
+                                required>
+
+                                <option value="" selected disabled>
+                                    اختاري طريقة الاستلام
+                                </option>
+
+                                <option value="توصيل">
+                                    توصيل
+                                </option>
+
+                                <option value="استلام يدوي">
+                                    استلام يدوي
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- LOCATION -->
+                    <div class="p2-input-group">
+
+                        <label for="p2Address">
+                            العنوان / المنطقة
+                        </label>
+
+                        <div class="p2-input-box">
+                            <span>⌖</span>
+
+                            <input type="text"
+                                id="p2Address"
+                                name="address"
+                                placeholder="اكتبي المنطقة أو العنوان">
+                        </div>
+
+                    </div>
+
+
+                    <!-- DESCRIPTION -->
+                    <div class="p2-input-group p2-full-width">
+
+                        <label for="p2Description">
+                            تفاصيل التصميم <span>*</span>
+                        </label>
+
+                        <div class="p2-input-box p2-textarea-box">
+                            <span>✎</span>
+
+                            <textarea
+                                id="p2Description"
+                                name="description"
+                                placeholder="اكتبي كل التفاصيل التي تريدينها في التصميم..."
+                                rows="4"
+                                required
+                                maxlength="1500"></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- UPLOAD -->
+                    <div class="p2-upload-section p2-full-width">
+
+                        <div class="p2-upload-heading">
+                            <div>
+                                <h3>صورة توضيحية للتصميم</h3>
+                                <p>يمكنك رفع صورة من جهازك أو اختيار أحد منتجاتنا.</p>
+                            </div>
+
+                            <span>OPTIONAL</span>
+                        </div>
+
+
+                        <div class="p2-upload-content">
+
+                            <label for="p2File" class="p2-upload-box">
+
+                                <input type="file"
+                                    id="p2File"
+                                    accept="image/jpeg,image/png,image/webp">
+
+                                <span class="p2-upload-icon">⇧</span>
+
+                                <strong>اضغطي هنا لرفع صورة</strong>
+
+                                <small>JPG / PNG / WEBP</small>
+
+                            </label>
+
+
+                            <div class="p2-preview-box"
+                                id="p2PreviewBox">
+
+                                <div class="p2-empty-preview"
+                                    id="p2EmptyPreview">
+
+                                    <span>✧</span>
+                                    <p>ستظهر معاينة الصورة هنا</p>
+
+                                </div>
+
+                                <img src="" id="p2Preview"
+                                    alt="معاينة التصميم"
+                                    hidden>
+
+                                <button type="button"
+                                    id="p2Remove"
+                                    class="p2-remove-image"
+                                    hidden>×</button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- SUBMIT -->
+                <div class="p2-submit-wrapper">
+
+                    <div class="p2-submit-line"></div>
+
+                    <button type="submit" class="p2-submit-button">
+
+                        <span>➤</span>
+                        إرسال الطلب عبر واتساب
+
+                    </button>
+
+                    <div class="p2-submit-line"></div>
+
+                </div>
+
+                <p class="p2-form-note" id="p2Message"
+                    aria-live="polite">
+                    ✦ يسعدنا تنفيذ فكرتك بأجمل التفاصيل ✦
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+     PART 2 END
+========================================= -->
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="diamond-footer" id="footer">
+
+    <div class="footer-overlay"></div>
+
+    <div class="footer-container">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+
+            <div class="footer-logo">
+                DIAMOND
+            </div>
+
+            <div class="footer-brand-line"></div>
+
+            <p class="footer-slogan">
+                صناعة يدوية .. بلمسة من الإبداع
+            </p>
+
+            <p class="footer-description">
+                نصنع التفاصيل بحب، ونحول الأفكار
+                إلى قطع يدوية تحمل طابعاً خاصاً.
+            </p>
+
+            <div class="footer-instagram">
+                <a href="https://www.instagram.com/?hl=ar" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <span>تابعونا على إنستجرام</span>
+            </div>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+        <div class="footer-column">
+
+            <div class="footer-heading">
+                <i class="fa-solid fa-gem"></i>
+                <h3>روابط سريعة</h3>
+            </div>
+
+            <div class="footer-links">
+                <a href="#Home">الرئيسية</a>
+                <a href="#about">من نحن</a>
+                <a href="#products">منتجاتنا</a>
+                <a href="#offers">عروضنا</a>
+                <a href="#contact">تواصل معنا</a>
+            </div>
+
+        </div>
+
+
+        <!-- SERVICES -->
+        <div class="footer-column">
+
+            <div class="footer-heading">
+                <i class="fa-solid fa-heart"></i>
+                <h3>خدماتنا</h3>
+            </div>
+
+            <div class="footer-links">
+                <a href="#services">تصميم حسب الطلب</a>
+                <a href="#services">هدايا مميزة</a>
+                <a href="#services">منتجات يدوية</a>
+                <a href="#services">أفكار إبداعية</a>
+                <a href="#services">تغليف أنيق</a>
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT -->
+        <div class="footer-column footer-contact">
+
+            <div class="footer-heading">
+                <i class="fa-solid fa-envelope"></i>
+                <h3>معلومات التواصل</h3>
+            </div>
+
+            <div class="footer-contact-info">
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>مصر</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>info@diamond.com</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+
+        <div class="footer-bottom-line"></div>
+
+        <p>
+            © 2026 DIAMOND - جميع الحقوق محفوظة
+        </p>
+
+        <i class="fa-solid fa-heart"></i>
+
+        <div class="footer-bottom-line"></div>
+
+    </div>
+
+</footer>
+
+
+
+
+<script src="index.js"></script>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,748 @@
+
+<!-- =========================================
+     بداية شاشة الدخول يا يوسف - DIAMOND INTRO
+========================================= -->
+
+<div class="diamond-intro" id="diamondIntro">
+
+    <!-- بداية خلفية الإضاءة -->
+    <div class="intro-light intro-light-one"></div>
+    <div class="intro-light intro-light-two"></div>
+    <!-- نهاية خلفية الإضاءة -->
+
+
+    <!-- بداية خطوط النور -->
+    <div class="light-orbit orbit-one"></div>
+    <div class="light-orbit orbit-two"></div>
+    <div class="light-orbit orbit-three"></div>
+    <!-- نهاية خطوط النور -->
+
+
+    <!-- بداية محتوى البراند -->
+    <div class="intro-content">
+
+        <div class="intro-small-text">
+            THE BEAUTY OF HANDMADE
+        </div>
+
+        <h1 class="diamond-logo">
+            DIAMOND
+        </h1>
+
+        <div class="intro-divider"></div>
+
+        <p class="intro-description">
+            تفاصيل صغيرة ... تصنع جمالاً لا يُنسى
+        </p>
+
+    </div>
+    <!-- نهاية محتوى البراند -->
+
+
+    <!-- بداية شاشة الترحيب -->
+    <div class="intro-welcome" id="introWelcome">
+
+        <div class="welcome-small">
+            A SPECIAL PLACE FOR YOU
+        </div>
+
+        <h2> DIAMOND شرفتنا في </h2>
+
+        <p class="welcome-description">
+            يسعدنا معرفة اسمك
+        </p>
+
+        <input
+            type="text"
+            id="visitorName"
+            placeholder="اكتب اسمك هنا..."
+            maxlength="30"
+            autocomplete="given-name"
+        >
+
+        <button id="welcomeButton">
+            <span>دخول الموقع</span>
+            <span class="button-arrow">←</span>
+        </button>
+
+        <div class="welcome-error" id="welcomeError">
+            من فضلك اكتب اسمك أولاً
+        </div>
+
+    </div>
+    <!-- نهاية شاشة الترحيب -->
+
+
+    <!-- بداية رسالة الترحيب بالاسم -->
+    <div class="intro-greeting" id="introGreeting">
+
+        <div class="greeting-line"></div>
+
+        <p>DIAMOND أهلاً بيك في عالم </p>
+
+        <h2 id="greetingName"></h2>
+
+        <span>سعداء بوجودك معنا</span>
+
+    </div>
+    <!-- نهاية رسالة الترحيب بالاسم -->
+
+
+    <!-- بداية تأثير الدخول -->
+    <div class="intro-flash" id="introFlash"></div>
+    <!-- نهاية تأثير الدخول -->
+
+
+</div>
+
+<!-- =========================================
+     نهاية شاشة الدخول يا يوسف - DIAMOND INTRO
+========================================= -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   بداية شاشة الدخول يا يوسف - DIAMOND INTRO
+========================================= */
+
+.diamond-intro {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    background: #f7e1ac;;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    transition: opacity 1.2s ease, visibility 1.2s ease;
+}
+
+/* إخفاء شاشة الدخول */
+
+.diamond-intro.intro-exit {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+
+/* =========================================
+   01 - BACKGROUND LIGHTS
+   الإضاءة الخلفية
+========================================= */
+.intro-light-one {
+    background: #c9a542;
+    top: -150px;
+    right: -100px;
+    animation: lightFloatOne 6s ease-in-out infinite alternate;
+}
+.intro-light-two {
+    background: #D4AF37;
+    bottom: -180px;
+    left: -100px;
+    animation: lightFloatTwo 7s ease-in-out infinite alternate;
+}
+
+
+/* =========================================
+   02 - LIGHT ORBITS
+   خطوط النور المحيطة بالبراند
+========================================= */
+
+.light-orbit {
+    position: absolute;
+    width: min(430px, 85vw);
+    height: min(430px, 85vw);
+    border: 1px solid transparent;
+    border-top-color: rgba(255,255,255,0.95);
+    border-right-color: rgba(212,175,55,0.7);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+    animation: orbitReveal 1.5s ease forwards,
+               orbitRotate 9s linear infinite;
+}
+
+.orbit-one {
+    animation-delay: 0.3s, 1.8s;
+}
+
+.orbit-two {
+    width: min(470px, 94vw);
+    height: min(470px, 94vw);
+    border-top-color: #FFFFFF;
+    border-left-color: rgba(212,175,55,0.7);
+    animation-delay: 0.7s, 2.2s;
+    animation-direction: normal, reverse;
+}
+
+.orbit-three {
+    width: min(510px, 100vw);
+    height: min(510px, 100vw);
+    border-bottom-color: rgba(255,255,255,0.8);
+    animation-delay: 1s, 2.5s;
+}
+
+
+/* =========================================
+   03 - BRAND CONTENT
+   محتوى البراند
+========================================= */
+
+.intro-content {
+    position: absolute;
+    z-index: 5;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    animation: brandReveal 1.8s ease both;
+    transition: 0.8s ease;
+}
+
+.intro-small-text {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #9A7732;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: textReveal 1s ease 0.6s forwards;
+}
+
+.diamond-logo {
+    font-size: clamp(45px, 10vw, 85px);
+    font-weight: 700;
+    letter-spacing: 10px;
+    color: #FFFFFF;
+    text-shadow:
+        0 0 5px #FFFFFF,
+        0 0 15px #F3E5AB,
+        0 0 30px #D4AF37,
+        0 0 55px rgba(212,175,55,0.8);
+    animation: logoGlow 3s ease-in-out infinite alternate;
+}
+
+.intro-divider {
+    width: 0;
+    height: 2px;
+    margin: 20px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #FFFFFF,
+        #C49A35,
+        #FFFFFF,
+        transparent
+    );
+    animation: dividerGrow 1.5s ease 1s forwards;
+}
+
+.intro-description {
+    color: #80652F;
+    font-size: 14px;
+    letter-spacing: 1px;
+    opacity: 0;
+    animation: textReveal 1s ease 1.4s forwards;
+}
+
+
+/* =========================================
+   04 - WELCOME FORM
+   خانة كتابة الاسم
+========================================= */
+
+.intro-welcome {
+    position: absolute;
+    z-index: 10;
+    width: min(90%, 390px);
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(35px) scale(0.95);
+    transition: 1s ease;
+}
+
+.intro-welcome.show-welcome {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+.welcome-small {
+    color: #A17D35;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.intro-welcome h2 {
+    color: #8A6932;
+    font-size: clamp(23px, 5vw, 32px);
+    margin-bottom: 12px;
+}
+
+.welcome-description {
+    color: #927D54;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.intro-welcome input {
+    width: 100%;
+    height: 55px;
+    border: 1px solid rgba(174,137,58,0.45);
+    border-radius: 5px;
+    outline: none;
+    background: rgba(255,255,255,0.55);
+    color: #725426;
+    text-align: center;
+    font-size: 16px;
+    font-family: inherit;
+    transition: 0.4s ease;
+}
+
+.intro-welcome input::placeholder {
+    color: #A38D61;
+}
+
+.intro-welcome input:focus {
+    border-color: #C49A35;
+    box-shadow: 0 0 20px rgba(212,175,55,0.25);
+    background: #FFFFFF;
+}
+
+.intro-welcome button {
+    width: 100%;
+    height: 55px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(120deg, #C49A35, #E8CC7A, #C49A35);
+    background-size: 200% auto;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    transition: 0.5s ease;
+}
+
+.intro-welcome button:hover {
+    background-position: right center;
+    box-shadow: 0 0 25px rgba(196,154,53,0.5);
+    transform: translateY(-3px);
+}
+
+.button-arrow {
+    font-size: 20px;
+    transition: 0.4s ease;
+}
+
+.intro-welcome button:hover .button-arrow {
+    transform: translateX(-5px);
+}
+
+.welcome-error {
+    color: #A65C40;
+    font-size: 12px;
+    margin-top: 12px;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.welcome-error.show-error {
+    opacity: 1;
+}
+
+
+/* =========================================
+   05 - PERSONAL GREETING
+   الترحيب باسم الزائر
+========================================= */
+
+.intro-greeting {
+    position: absolute;
+    z-index: 15;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.8);
+}
+
+.intro-greeting.show-greeting {
+    visibility: visible;
+    animation: greetingReveal 1.2s ease forwards;
+}
+
+.greeting-line {
+    width: 70px;
+    height: 2px;
+    background: #FFFFFF;
+    margin: 0 auto 25px;
+    box-shadow: 0 0 15px #FFFFFF;
+}
+
+.intro-greeting p {
+    color: #9A7732;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.intro-greeting h2 {
+    font-size: clamp(30px, 7vw, 50px);
+    color: #FFFFFF;
+    text-shadow:
+        0 0 10px #FFFFFF,
+        0 0 25px #D4AF37,
+        0 0 45px #D4AF37;
+    margin-bottom: 20px;
+}
+
+.intro-greeting span {
+    color: #8C713D;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   06 - FLASH EFFECT
+   وميض الدخول
+========================================= */
+
+.intro-flash {
+    position: absolute;
+    inset: 0;
+    z-index: 30;
+    background: #FFFFFF;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro-flash.flash-active {
+    animation: flashEffect 1.2s ease forwards;
+}
+
+
+/* =========================================
+   07 - KEYFRAMES
+   جميع الحركات والأنيميشن
+========================================= */
+
+@keyframes logoGlow {
+    from {
+        text-shadow:
+            0 0 5px #FFFFFF,
+            0 0 15px #F3E5AB,
+            0 0 30px #D4AF37;
+    }
+
+    to {
+        text-shadow:
+            0 0 10px #FFFFFF,
+            0 0 25px #F3E5AB,
+            0 0 50px #D4AF37,
+            0 0 80px #D4AF37;
+    }
+}
+
+@keyframes brandReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+        filter: blur(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+}
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes dividerGrow {
+    to {
+        width: 170px;
+    }
+}
+
+@keyframes orbitReveal {
+    to {
+        opacity: 0.7;
+    }
+}
+
+@keyframes orbitRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes lightFloatOne {
+    to {
+        transform: translate(-70px, 80px);
+    }
+}
+
+@keyframes lightFloatTwo {
+    to {
+        transform: translate(70px, -60px);
+    }
+}
+
+@keyframes greetingReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(30px);
+        filter: blur(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes flashEffect {
+    0% {
+        opacity: 0;
+    }
+
+    35% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+
+/* =========================================
+   08 - RESPONSIVE
+   توافق شاشة الدخول مع الموبايل
+========================================= */
+
+@media (max-width: 600px) {
+
+    .diamond-logo {
+        letter-spacing: 5px;
+    }
+
+    .intro-small-text {
+        letter-spacing: 3px;
+    }
+
+    .intro-description {
+        font-size: 12px;
+    }
+
+    .light-orbit {
+        max-width: 85vw;
+        max-height: 85vw;
+    }
+
+}
+
+/* =========================================
+   نهاية شاشة الدخول يا يوسف - DIAMOND INTRO
+========================================= */
+
+
+
+
+
+
+
+
+
+
+// =========================================
+// بداية شاشة الدخول يا يوسف - DIAMOND INTRO
+// =========================================
+
+
+// 01 - ELEMENTS
+// تحديد عناصر شاشة الدخول
+
+const intro = document.getElementById("diamondIntro");
+
+const welcome = document.getElementById("introWelcome");
+
+const visitorName = document.getElementById("visitorName");
+
+const welcomeButton = document.getElementById("welcomeButton");
+
+const welcomeError = document.getElementById("welcomeError");
+
+const greeting = document.getElementById("introGreeting");
+
+const greetingName = document.getElementById("greetingName");
+
+const flash = document.getElementById("introFlash");
+
+const brandContent = document.querySelector(".intro-content");
+
+
+// 02 - BRAND INTRO
+// الانتقال من ظهور البراند إلى الترحيب
+
+setTimeout(() => {
+
+    brandContent.style.opacity = "0";
+    brandContent.style.transform = "scale(1.2)";
+
+    setTimeout(() => {
+
+        brandContent.style.display = "none";
+
+        welcome.classList.add("show-welcome");
+
+        visitorName.focus();
+
+    }, 800);
+
+}, 4000);
+
+
+// 03 - WELCOME FUNCTION
+// استقبال اسم المستخدم
+
+function welcomeVisitor() {
+
+    const name = visitorName.value.trim();
+
+    // التأكد من كتابة الاسم
+
+    if (name === "") {
+
+        welcomeError.classList.add("show-error");
+
+        visitorName.focus();
+
+        return;
+
+    }
+
+    welcomeError.classList.remove("show-error");
+
+
+    // عرض اسم المستخدم
+
+    greetingName.textContent = name;
+
+
+    // إخفاء خانة الاسم
+
+    welcome.classList.remove("show-welcome");
+
+
+    // إظهار رسالة الترحيب
+
+    setTimeout(() => {
+
+        greeting.classList.add("show-greeting");
+
+    }, 700);
+
+
+    // تنفيذ الوميض بعد الترحيب
+
+    setTimeout(() => {
+
+        flash.classList.add("flash-active");
+
+    }, 2600);
+
+
+    // دخول الموقع
+
+    setTimeout(() => {
+
+        intro.classList.add("intro-exit");
+
+    }, 3400);
+
+}
+
+
+// 04 - BUTTON EVENT
+// تشغيل الترحيب عند الضغط على الزر
+
+welcomeButton.addEventListener("click", welcomeVisitor);
+
+
+// 05 - ENTER KEY
+// تشغيل الزر عند الضغط على Enter
+
+visitorName.addEventListener("keydown", (event) => {
+
+    if (event.key === "Enter") {
+
+        welcomeVisitor();
+
+    }
+
+});
+
+
+// 06 - INPUT ERROR
+// إزالة رسالة الخطأ عند الكتابة
+
+visitorName.addEventListener("input", () => {
+
+    welcomeError.classList.remove("show-error");
+
+});
+
+
+// =========================================
+// نهاية شاشة الدخول يا يوسف - DIAMOND INTRO
+// =========================================
+
+

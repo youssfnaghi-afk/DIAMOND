@@ -1,0 +1,756 @@
+
+/* =========================================
+   SECTION 2 البدايه 
+   PRODUCTS DESIGN
+========================================= */
+
+.sec2 .products-section {
+    width: 90%;
+    max-width: 1450px;
+    margin: 100px auto;
+    padding: 85px 35px;
+    position: relative;
+    direction: rtl;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(255, 255, 255, 0.85),
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #F8E8D8,
+            #E8C8A8,
+            #F5E2CF
+        );
+
+    border-radius: 35px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.sec2 .products-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.sec2 .products-subtitle {
+    display: block;
+    color: #A47749;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+
+    opacity: 0;
+    transform: translateY(25px);
+
+    transition: 0.8s ease;
+}
+
+.sec2 .products-title {
+    color: #593820;
+    font-size: clamp(35px, 5vw, 58px);
+    font-weight: 800;
+    margin: 0;
+
+    text-shadow:
+        0 3px 15px rgba(184, 120, 32, 0.12);
+
+    min-height: 1.3em;
+}
+
+.sec2 .heading-line {
+    width: 0;
+    height: 3px;
+    margin: 18px auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #B87820,
+        #E8C8A8,
+        #B87820,
+        transparent
+    );
+
+    transition: width 1.2s ease;
+}
+
+.sec2 .products-description {
+    color: #80644B;
+    font-size: 16px;
+    line-height: 2;
+
+    opacity: 0;
+    transform: translateY(20px);
+
+    transition: 0.8s ease;
+}
+
+
+/* HEADING ANIMATION */
+
+.sec2 .products-heading.heading-show .products-subtitle,
+.sec2 .products-heading.heading-show .products-description {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sec2 .products-heading.heading-show .heading-line {
+    width: 90px;
+}
+
+
+/* =========================================
+   FILTERS
+========================================= */
+
+.sec2 .products-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-bottom: 50px;
+}
+
+.sec2 .filter-item {
+    padding: 11px 24px;
+    border-radius: 50px;
+
+    color: #70482D;
+    background: rgba(255, 249, 242, 0.75);
+
+    border: 1px solid rgba(184, 120, 32, 0.16);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.sec2 .filter-item:hover,
+.sec2 .filter-item.active {
+    color: #FFF9F2;
+    background: #6D3616;
+
+    border-color: #B87820;
+
+    box-shadow:
+        0 5px 18px rgba(109, 54, 22, 0.2);
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   PRODUCTS GRID
+========================================= */
+
+.sec2 .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    perspective: 1200px;
+}
+
+
+/* =========================================
+   PRODUCT CARD
+========================================= */
+
+.sec2 .product-card {
+    position: relative;
+    overflow: hidden;
+
+    padding: 12px;
+
+    background: rgba(255, 249, 242, 0.85);
+
+    border: 1px solid rgba(184, 120, 32, 0.23);
+    border-radius: 22px;
+
+    box-shadow:
+        0 8px 22px rgba(80, 45, 20, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    opacity: 0;
+    transform: translateY(65px) rotateX(12deg) scale(0.94);
+
+    transform-style: preserve-3d;
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.7s cubic-bezier(.2,.8,.2,1),
+        box-shadow 0.5s ease,
+        border-color 0.5s ease;
+}
+
+.sec2 .product-card.card-show {
+    opacity: 1;
+    transform: translateY(0) rotateX(0) scale(1);
+}
+
+.sec2 .product-card:hover {
+    border-color: rgba(184, 120, 32, 0.7);
+
+    box-shadow:
+        0 18px 38px rgba(80, 45, 20, 0.16),
+        0 0 20px rgba(184, 120, 32, 0.13);
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.sec2 .product-image {
+    position: relative;
+    width: 100%;
+    height: 310px;
+
+    overflow: hidden;
+    border-radius: 15px;
+
+    background: #E8D5C1;
+}
+
+.sec2 .product-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+
+    transition:
+        transform 0.9s cubic-bezier(.2,.7,.3,1),
+        filter 0.8s ease;
+}
+
+.sec2 .product-card:hover .product-image img {
+    transform: scale(1.09);
+    filter: brightness(1.06);
+}
+
+
+/* =========================================
+   GOLDEN LIGHT EFFECT
+   A SOFT LIGHT EVERY 3 SECONDS
+========================================= */
+
+.sec2 .product-image::after {
+    content: "";
+    position: absolute;
+
+    top: -100%;
+    left: -100%;
+
+    width: 55%;
+    height: 300%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 236, 190, 0.55),
+        rgba(255, 255, 255, 0.12),
+        transparent
+    );
+
+    transform: rotate(25deg);
+
+    animation: golden-image-light 3s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes golden-image-light {
+
+    0%, 55% {
+        left: -100%;
+    }
+
+    100% {
+        left: 160%;
+    }
+
+}
+
+
+/* =========================================
+   IMAGE OVERLAY
+========================================= */
+
+.sec2 .image-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(73, 39, 19, 0.12),
+        transparent 45%
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   PRODUCT INFO
+========================================= */
+
+.sec2 .product-info {
+    padding: 19px 10px 12px;
+    text-align: right;
+}
+
+.sec2 .product-category {
+    display: inline-block;
+
+    color: #A47749;
+    font-size: 12px;
+    font-weight: 700;
+
+    margin-bottom: 9px;
+}
+
+.sec2 .product-info h3 {
+    color: #593820;
+
+    font-size: 19px;
+    font-weight: 800;
+
+    margin: 0 0 10px;
+
+    transition: color 0.4s ease;
+}
+
+.sec2 .product-card:hover .product-info h3 {
+    color: #A56B25;
+}
+
+.sec2 .product-info p {
+    color: #80644B;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .sec2 .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .sec2 .product-image {
+        height: 280px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .sec2 .products-section {
+        width: 94%;
+        padding: 55px 12px;
+        margin: 60px auto;
+        border-radius: 23px;
+    }
+
+    .sec2 .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .sec2 .product-card {
+        padding: 7px;
+        border-radius: 15px;
+    }
+
+    .sec2 .product-image {
+        height: 190px;
+        border-radius: 11px;
+    }
+
+    .sec2 .product-info {
+        padding: 13px 5px 8px;
+    }
+
+    .sec2 .product-info h3 {
+        font-size: 14px;
+    }
+
+    .sec2 .product-info p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .sec2 .product-category {
+        font-size: 10px;
+    }
+
+    .sec2 .products-filters {
+        gap: 7px;
+        margin-bottom: 30px;
+    }
+
+    .sec2 .filter-item {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sec2 .product-image::after {
+        animation: none;
+    }
+
+    .sec2 .product-card,
+    .sec2 .product-image img {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================
+   SECTION 2 النهايه 
+========================================= */
+
+
+
+
+
+
+
+/* =========================================
+   SECTION 2 البدايه 
+   PRODUCTS JAVASCRIPT ANIMATIONS
+========================================= */
+
+
+/* =========================================
+   1. SELECT ELEMENTS
+========================================= */
+
+const productsSection = document.querySelector(
+    ".sec2 .products-section"
+);
+
+if (productsSection) {
+
+    const heading = productsSection.querySelector(
+        ".products-heading"
+    );
+
+    const title = productsSection.querySelector(
+        ".products-title"
+    );
+
+    const cards = productsSection.querySelectorAll(
+        ".product-card"
+    );
+
+    const filters = productsSection.querySelectorAll(
+        ".filter-item"
+    );
+
+
+    /* =========================================
+       2. TYPE WRITER TITLE ANIMATION
+    ========================================= */
+
+    let titleStarted = false;
+
+    function typeTitle() {
+
+        if (titleStarted) return;
+
+        titleStarted = true;
+
+        const titleText = title.dataset.title;
+
+        let letterIndex = 0;
+
+        title.textContent = "";
+
+        function writeLetter() {
+
+            if (letterIndex < titleText.length) {
+
+                title.textContent += titleText[letterIndex];
+
+                letterIndex++;
+
+                setTimeout(writeLetter, 180);
+
+            }
+
+        }
+
+        writeLetter();
+
+    }
+
+
+    /* =========================================
+       3. SCROLL REVEAL ANIMATION
+    ========================================= */
+
+    const sectionObserver = new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach((entry) => {
+
+                if (entry.isIntersecting) {
+
+                    heading.classList.add("heading-show");
+
+                    typeTitle();
+
+                    cards.forEach((card, index) => {
+
+                        setTimeout(() => {
+
+                            card.classList.add("card-show");
+
+                        }, index * 150);
+
+                    });
+
+                    sectionObserver.disconnect();
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: 0.15
+        }
+
+    );
+
+    sectionObserver.observe(productsSection);
+
+
+    /* =========================================
+       4. 3D CARD MOVEMENT
+    ========================================= */
+
+    const isTouchDevice =
+        window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+    if (isTouchDevice) {
+
+        cards.forEach((card) => {
+
+            card.addEventListener("mousemove", (event) => {
+
+                const rect = card.getBoundingClientRect();
+
+                const x = event.clientX - rect.left;
+
+                const y = event.clientY - rect.top;
+
+                const centerX = rect.width / 2;
+
+                const centerY = rect.height / 2;
+
+                const rotateY = ((x - centerX) / centerX) * 5;
+
+                const rotateX = ((centerY - y) / centerY) * 5;
+
+                card.style.transform =
+                    `translateY(-5px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+
+            });
+
+
+            card.addEventListener("mouseleave", () => {
+
+                card.style.transform =
+                    "translateY(0) rotateX(0deg) rotateY(0deg) scale(1)";
+
+            });
+
+        });
+
+    }
+
+
+    /* =========================================
+       5. PRODUCT FILTER SYSTEM
+    ========================================= */
+
+    filters.forEach((filter) => {
+
+        filter.addEventListener("click", () => {
+
+            filters.forEach((item) => {
+
+                item.classList.remove("active");
+
+            });
+
+            filter.classList.add("active");
+
+            const selectedCategory =
+                filter.textContent.trim();
+
+            cards.forEach((card) => {
+
+                const cardCategory = card.querySelector(
+                    ".product-category"
+                ).textContent.trim();
+
+                const shouldShow =
+                    selectedCategory === "الكل" ||
+                    selectedCategory === cardCategory;
+
+                card.style.display = shouldShow ? "" : "none";
+
+            });
+
+        });
+
+    });
+
+}
+
+
+/* =========================================
+   SECTION 2 END
+========================================= */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="sec3" id="latest-products">
+
+    <!-- SECTION TITLE -->
+    <div class="sec3-title reveal">
+        <span class="sec3-subtitle">EXCLUSIVE COLLECTION</span>
+        <h2>أحدث منتجاتنا</h2>
+        <p>تفاصيل استثنائية صُنعت لتبقى في الذاكرة</p>
+        <div class="title-line"></div>
+    </div>
+
+    <!-- PRODUCTS CONTAINER -->
+    <div class="sec3-container">
+
+        <!-- BIG MAIN CARD - LEFT -->
+        <div class="latest-main-card product-reveal">
+
+            <!-- الصورة الرئيسية: ضع صورتك هنا -->
+            <img src="LATEST-PRODUCTS/latest-main.jpg"
+                 alt="Main Latest Product">
+
+            <div class="main-card-overlay"></div>
+
+            <!-- العبارة التي تظهر عند مرور الماوس -->
+            <div class="main-quote">
+                <span>صبرًا فإن اللقاء قريب</span>
+            </div>
+
+            <div class="main-card-label">
+                <span>ROYAL SELECTION</span>
+            </div>
+
+        </div>
+
+        <!-- FOUR SMALL CARDS - RIGHT -->
+        <div class="latest-grid">
+
+            <!-- CARD 1 - TOP LEFT -->
+            <div class="latest-card product-reveal">
+                <img src="LATEST-PRODUCTS/latest-1.jpg"
+                     alt="Latest Product 1">
+                <div class="card-light"></div>
+                <div class="card-number">01</div>
+            </div>
+
+            <!-- CARD 2 - TOP RIGHT -->
+            <div class="latest-card product-reveal">
+                <img src="LATEST-PRODUCTS/latest-2.jpg"
+                     alt="Latest Product 2">
+                <div class="card-light"></div>
+                <div class="card-number">02</div>
+            </div>
+
+            <!-- CARD 3 - BOTTOM LEFT -->
+            <div class="latest-card product-reveal">
+                <img src="LATEST-PRODUCTS/latest-3.jpg"
+                     alt="Latest Product 3">
+                <div class="card-light"></div>
+                <div class="card-number">03</div>
+            </div>
+
+            <!-- CARD 4 - BOTTOM RIGHT -->
+            <div class="latest-card product-reveal">
+                <img src="LATEST-PRODUCTS/latest-4.jpg"
+                     alt="Latest Product 4">
+                <div class="card-light"></div>
+                <div class="card-number">04</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- IMAGE VIEWER -->
+    <div class="product-viewer">
+        <div class="viewer-close">×</div>
+        <img src="" alt="Product Preview">
+    </div>
+
+</section>
